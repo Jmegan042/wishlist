@@ -2,6 +2,14 @@
 A wishlist for Xmas, Birthday and beyond that goes beyond amazon. 
 
 
+## Pool Playing
+|Item|Price|Notes|
+|:--:|:--:|:--:|
+[Breaking Cue](https://www.amazon.com/BlkCueShark-Carbon-Fiber-3-Piece-Uni-Loc/dp/B0GG32FRMD)|$119| A great cue that I've used before - Blue or Grey please, not the green or magenta.
+[Pool Chalk - Taom](https://www.amazon.com/TAOM-V10-Chalk-Cube-Only/dp/B09K4HLPF2)|$20| Great chalk - seems expensive but one of these lasts years of continual use
+[Glove](https://www.amazon.com/Lion-helper-Billiard-Splicing-Process/dp/B0C22MQG5F/)|$10| I always need multiple gloves, they wear out! 
+[Cue Case](https://www.pooldawg.com/predator-roadline-3x5-teal)|$230| The predator roadline case - I like the teal (A LOT), but any color is great! If looking at alternatives, please a 3 cue case that is listed as HARD and not SOFT. 
+
 ## Fishing Stuff
 |Item|Price|Notes|
 |:--:|:--:|:--:|
@@ -35,7 +43,6 @@ Fishing Waders (stocking, not booted)| Varies Greatly| Please neoprene or gorete
 |Item|Price|Notes|
 |:--:|:--:|:--:|
 [Bass distortion pedal](https://reverb.com/p/zvex-basstortion)|~$200|Specifically, this pedal. Vendor doesn't matter, but it's a hard to find pedal. 
-[Sans Amp Preamp Pedal](https://reverb.com/item/9887418-tech-21-sansamp-character-series-vt-bass-di)| ~$240| Used is fine! 
 Rickenbacker 4003 Bass|~$2500|Not natural maple finish
 [15 Ft XLR Cable](https://www.musiciansfriend.com/accessories/musicians-gear-lo-z-xlr-microphone-cable/338001000002000?rNtt=xlr%20cables&index=12)|$13 | 15 ft please, no need for the fancy cables
 [18 Ft Instrument Cable](https://www.musiciansfriend.com/accessories/fender-deluxe-series-straight-to-angle-instrument-cable/l47917000003001)| $23| 18.6ft black tweed please
@@ -45,12 +52,9 @@ Rickenbacker 4003 Bass|~$2500|Not natural maple finish
 ## Computer Nerd Stuff
 |Item|Price|Notes|
 |:--:|:--:|:--:|
-[3D Printer](https://us.store.bambulab.com/products/p1s?id=583855874739507213)|$400| A big ticket item, but the best entry level one from all friend recommendations 
 [Desk pad](https://store.gamersnexus.net/products/15-yr-mouse-mat)|$30|Don't need an autographed one
-[Flight Sim Button Panel](https://www.logitechg.com/en-us/products/flight/flight-simulator-switch-panel.945-000030.html)|$99|Great starter button pad for flight sim
-[Solar powered bluetooth keyboard](https://www.logitech.com/en-us/products/keyboards/k750-wireless-solar.920-002912.html?utm_source=google&srsltid=AfmBOoqa8Bi7y1LdI1TZv2DODoSpGqnMetmB-yNwBFFX9rvlzdkqOBhePQc)|$55| Seems silly, but batteries in these things are horrible always. Why not bypass that? 
-[Seeed Studio XIAO ESP32-C6](https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32C6-p-5884.html)|~$4 each| Little side projects always need microcontrollers! A few would be nice! 
-[Temp/Humidity Sensor](https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT11.html)|~$4 each| Sensor for temperature and humididty for side-projects. 
+[Elegoo 3D Printing Gift Card](https://us.elegoo.com/products/elegoo-gift-card?variant=50315924340839)| $unk| I'll be buying a lot of filament, so any amount goes a long way! 
+
 
 ## Random Stuff
 |Item|Price|Notes|
