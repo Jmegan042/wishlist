@@ -35,7 +35,6 @@ Fishing Waders (stocking, not booted)| Varies Greatly| Please neoprene or gorete
 [Colorado Blade Stickers](https://www.lurepartsonline.com/Holographic-Stickers?quantity=1&custcol_other_style=25&custcol_beads_eyes_paint_size=183&custcol_beads_eyes_paint_color=154)| $2| Silver or gold work great! 
 [Dropshot Swivels](https://www.lurepartsonline.com/Drop-Shot-Swivels) | $12/100 pack| Goes with mold
 [Dropshot Mold](https://www.lurepartsonline.com/DropShot-Sinker-Mold-FDS-8-A)| $48| Goes with swivels
-[Splitshot molds](https://www.lurepartsonline.com/Rem-SplitShot-Mold-RM-1438)|$48|
 [Egg Hooks](https://troutbeads.com/shop/beadhooks/bh10-100/)|$28/pack of 100| Need size 10 and 8
 
 
