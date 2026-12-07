@@ -10,6 +10,13 @@ A wishlist for Xmas, Birthday and beyond that goes beyond amazon.
 [Glove](https://www.amazon.com/Lion-helper-Billiard-Splicing-Process/dp/B0C22MQG5F/)|$10| I always need multiple gloves, they wear out! 
 [Cue Case](https://www.pooldawg.com/predator-roadline-3x5-teal)|$230| The predator roadline case - I like the teal (A LOT), but any color is great! If looking at alternatives, please a 3 cue case that is listed as HARD and not SOFT. 
 
+## 3D-Printing
+|Item|Price|Notes|
+|:--:|:--:|:--:|
+[Storage Totes](https://www.amazon.com/Vtopmart-Desiccant-Waterproof-Dust-Proof-Stackable/dp/B0GRZR5MD5)|$28 for 6| Self contained storage containers for filament that needs to be dried. 
+[Elegoo 3D Printing Gift Card](https://us.elegoo.com/products/elegoo-gift-card?variant=50315924340839)| $unk| I'll be buying a lot of filament, so any amount goes a long way! 
+[Diamond Tipped Nozzle](https://www.durozzle.com/products/ruby-tungsten-carbide-diamond-pcd-nozzles-for-elegoo-centauri-carbon?variant=51663363735853)|$60| A nozzle for printing carbon fiber and very hard materials - specific for my printer here, 0.4mm please. 
+
 ## Fishing Stuff
 |Item|Price|Notes|
 |:--:|:--:|:--:|
@@ -53,7 +60,7 @@ Rickenbacker 4003 Bass|~$2500|Not natural maple finish
 |Item|Price|Notes|
 |:--:|:--:|:--:|
 [Desk pad](https://store.gamersnexus.net/products/15-yr-mouse-mat)|$30|Don't need an autographed one
-[Elegoo 3D Printing Gift Card](https://us.elegoo.com/products/elegoo-gift-card?variant=50315924340839)| $unk| I'll be buying a lot of filament, so any amount goes a long way! 
+
 
 
 ## Random Stuff
